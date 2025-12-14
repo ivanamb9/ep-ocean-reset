@@ -1,4 +1,3 @@
-/* browser spacing */
 * {
     margin: 0;
     padding: 0;
@@ -12,23 +11,22 @@
 }
 
 .home-button img {
-  width: 40px;      /* adjust as you like */
+  width: 40px;     
   height: auto;
   cursor: pointer;
   transition: opacity 0.2s ease;
 }
 
 .home-button img:hover {
-  opacity: 0.7;     /* optional hover effect */
+  opacity: 0.7;    
 }
 
-/* (photo at the top) */
 .hero-section {
     width: 100%;
     height: 100vh;                
-    background-image: url("images/lh1.jpg");
-    background-size: cover;       /* Makes the image fill the section */
-    background-position: center;  /* Centers the important part */
+    background-image: url("/assets/images/hbl1.jpg");
+    background-size: cover;      
+    background-position: center;  
     background-repeat: no-repeat;
     display: flex;
     justify-content: center;
@@ -37,10 +35,9 @@
     position: relative;
 }
 
-/* HERO SECTION TEXT STYLING */
 .hero-text {
     position: absolute;
-    top: 50%; /* Adjust this if you want to position the text higher or lower */
+    top: 50%; 
     left: 50%;
     transform: translate(-50%, -50%);
     text-align: center;
@@ -54,14 +51,14 @@
     font-family: "Great Vibes", cursive;
     font-size: 2rem;
     position: absolute;
-    top: 20px;              /* Distance from the top of the picture */
+    top: 20px;            
     left: 50%;
     transform: translateX(-50%);
     color: #FFFFD8;
     text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
 }
 
-/* TITLE TEXT */
+/* TITLE  */
 .lighthouse-park {
     font-family: "Great Vibes", cursive;
     font-size: 6rem;
@@ -225,19 +222,6 @@
   margin-top: 50px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* footer */
 footer {
     background: #482E1D;
@@ -258,10 +242,9 @@ footer {
     gap: 20px;
 }
 
-/* icon wrapper (clickable box) */
 .icon-links a {
-  color: #F0EAD8; /* pale cream color */
-  background-color: #482E1D; /* brown */
+  color: #F0EAD8; 
+  background-color: #482E1D;
   padding: 10px 15px;
   margin-right: 10px;
   border-radius: 6px;
@@ -271,7 +254,7 @@ footer {
   transition: background-color 0.3s ease;
 }
 .icon-links a:hover {
-  background-color: #60442B; /* slightly lighter brown */
+  background-color: #60442B; 
 }
 
 .menu-header {
